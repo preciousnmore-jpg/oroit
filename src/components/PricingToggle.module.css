@@ -1,0 +1,167 @@
+.container {
+  width: 100%;
+}
+
+.toggleWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #6B7280;
+}
+
+.activeLabel {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1B2E4B;
+}
+
+.toggleBtn {
+  width: 64px;
+  height: 32px;
+  background-color: #1B2E4B;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s;
+}
+
+.toggleCircle {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.toggleCircle.annual {
+  transform: translateX(32px);
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E8ECF0;
+  border-radius: 12px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(27, 46, 75, 0.08);
+}
+
+.popularCard {
+  border: 2px solid #3ECFB2;
+  box-shadow: 0 8px 16px rgba(62, 207, 178, 0.1);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -14px;
+  background-color: #3ECFB2;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  border-radius: 20px;
+}
+
+.discountBadge {
+  background-color: #E6FAF6;
+  color: #3ECFB2;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.planName {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1B2E4B;
+  margin-bottom: 8px;
+}
+
+.composition {
+  font-size: 1rem;
+  color: #6B7280;
+  margin-bottom: 32px;
+}
+
+.priceWrapper {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1A1A2E;
+}
+
+.period {
+  font-size: 1rem;
+  color: #6B7280;
+  margin-left: 4px;
+}
+
+.btn {
+  width: 100%;
+  padding: 14px 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btnSecondary {
+  background-color: #F8F9FA;
+  color: #1B2E4B;
+  border: 1px solid #E8ECF0;
+}
+
+.btnSecondary:hover {
+  background-color: #E8ECF0;
+}
+
+.btnPrimary {
+  background-color: #1B2E4B;
+  color: #FFFFFF;
+}
+
+.btnPrimary:hover {
+  background-color: #3ECFB2;
+  color: #1B2E4B;
+}
+
+@media (max-width: 768px) {
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+}

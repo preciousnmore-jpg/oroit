@@ -1,0 +1,345 @@
+.container {
+  font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+  color: #1A1A2E;
+  overflow-x: hidden;
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #E8ECF0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1B2E4B;
+  text-decoration: none;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLogin {
+  font-weight: 600;
+  color: #1B2E4B;
+  text-decoration: none;
+}
+
+.navLogin:hover {
+  color: #3ECFB2;
+}
+
+.navBtn {
+  background-color: #1B2E4B;
+  color: #FFFFFF;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.navBtn:hover {
+  background-color: #3ECFB2;
+  color: #1B2E4B;
+}
+
+/* Hero */
+.hero {
+  background-color: #FFFFFF;
+  padding: 160px 40px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 64px;
+}
+
+.heroContent {
+  flex: 1;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #1B2E4B;
+  line-height: 1.3;
+  margin-bottom: 24px;
+  word-break: keep-all;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  max-width: 500px;
+  word-break: keep-all;
+}
+
+.heroBtn {
+  display: inline-block;
+  background-color: #1B2E4B;
+  color: #FFFFFF;
+  padding: 16px 40px;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.heroBtn:hover {
+  background-color: #3ECFB2;
+  color: #1B2E4B;
+}
+
+.heroImagePlaceholder {
+  flex: 1;
+  background-color: #1B2E4B;
+  border-radius: 16px;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 24px 48px rgba(27, 46, 75, 0.15);
+}
+
+.heroImageText {
+  color: #3ECFB2;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Core Features */
+.features {
+  background-color: #F8F9FA;
+  padding: 100px 40px;
+}
+
+.sectionInner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #1B2E4B;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.featureCard {
+  background-color: #FFFFFF;
+  border: 1px solid #E8ECF0;
+  border-radius: 12px;
+  padding: 40px 32px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(27, 46, 75, 0.08);
+}
+
+.featureTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1B2E4B;
+  margin-bottom: 16px;
+}
+
+.featureDesc {
+  font-size: 1rem;
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+/* Benefits */
+.benefits {
+  background-color: #FFFFFF;
+  padding: 100px 40px;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.benefitCard {
+  background-color: #FFFFFF;
+  border: 1px solid #E8ECF0;
+  border-radius: 12px;
+  border-left: 4px solid #3ECFB2;
+  padding: 40px 32px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.benefitCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(27, 46, 75, 0.08);
+}
+
+/* Pricing */
+.pricing {
+  background-color: #F8F9FA;
+  padding: 100px 40px;
+}
+
+/* CTA */
+.cta {
+  background-color: #1B2E4B;
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+}
+
+.ctaSubtitle {
+  font-size: 1.25rem;
+  color: #3ECFB2;
+  margin-bottom: 48px;
+}
+
+.ctaBtn {
+  display: inline-block;
+  background-color: #3ECFB2;
+  color: #1B2E4B;
+  padding: 18px 48px;
+  border-radius: 8px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ctaBtn:hover {
+  background-color: #FFFFFF;
+}
+
+/* Footer */
+.footer {
+  background-color: #FFFFFF;
+  border-top: 1px solid #E8ECF0;
+  padding: 40px;
+}
+
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerInfo {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.footerLogo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1B2E4B;
+}
+
+.footerCompany {
+  font-size: 0.875rem;
+  color: #6B7280;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.footerLink {
+  font-size: 0.875rem;
+  color: #6B7280;
+  text-decoration: none;
+}
+
+.footerLink:hover {
+  color: #1B2E4B;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    padding: 0 24px;
+  }
+  
+  .navLogin {
+    display: none;
+  }
+  
+  .hero {
+    flex-direction: column;
+    padding: 120px 24px 64px;
+    text-align: center;
+    gap: 48px;
+  }
+  
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+  
+  .heroSubtitle {
+    margin: 0 auto 32px;
+  }
+  
+  .heroImagePlaceholder {
+    width: 100%;
+    min-height: 240px;
+  }
+  
+  .features, .benefits, .pricing, .cta {
+    padding: 64px 24px;
+  }
+  
+  .featuresGrid, .benefitsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footerInner {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+  
+  .footerInfo {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+}
